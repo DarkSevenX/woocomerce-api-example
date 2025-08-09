@@ -9,7 +9,7 @@ dotenv.config();
 const consumerKey = process.env.CONSUMER_KEY;
 const consumerSecret = process.env.CONSUMER_SECRET;
 
-// URL base de tu tienda
+// URL base 
 const baseUrl = process.env.BASE_URL;
 
 async function obtenerPedidos() {
