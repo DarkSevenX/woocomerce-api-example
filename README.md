@@ -21,7 +21,7 @@ Un ejemplo práctico de cómo conectarse a la API REST de WooCommerce para obten
 
 1. **Clonar o descargar el proyecto:**
    ```bash
-   git clone <url-del-repositorio>
+   git clone https://github.com/DarkSevenX/woocomerce-api-example.git
    cd woocomerce-api-example
    ```
 
@@ -141,19 +141,6 @@ httpsAgent: new https.Agent({ rejectUnauthorized: false })
 ```
 > ⚠️ **Nota**: `rejectUnauthorized: false` permite certificados SSL no válidos. En producción, considera validar certificados adecuadamente.
 
-## 🛡️ Seguridad
-
-### Variables de Entorno
-- ✅ Las credenciales están en archivo `.env`
-- ✅ El archivo `.env` debe estar en `.gitignore`
-- ✅ Nunca hardcodear credenciales en el código
-
-### Buenas Prácticas
-- Usar permisos mínimos necesarios en la API
-- Validar certificados SSL en producción
-- Rotar credenciales periódicamente
-- Monitorear uso de la API
-
 ## 🚨 Manejo de Errores
 
 El código incluye manejo de errores para:
@@ -161,12 +148,6 @@ El código incluye manejo de errores para:
 - Respuestas de error de la API
 - Credenciales inválidas
 - Problemas de red
-
-```javascript
-catch (error) {
-  console.error("Error al obtener pedidos:", error.response?.data || error.message);
-}
-```
 
 ## 📚 API Endpoints Disponibles
 
